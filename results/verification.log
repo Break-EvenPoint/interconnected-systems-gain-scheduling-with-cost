@@ -1,0 +1,10 @@
+test_all_conditions (test_experiment.Verification.test_all_conditions) ... ok
+test_compressed_cost (test_experiment.Verification.test_compressed_cost) ... ok
+test_coupling_cancellation (test_experiment.Verification.test_coupling_cancellation) ... ok
+test_paths (test_experiment.Verification.test_paths) ... ok
+test_zero_equilibrium (test_experiment.Verification.test_zero_equilibrium) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.082s
+
+OK
